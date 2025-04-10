@@ -16,11 +16,11 @@ Follow these steps to set up the **Definition Guessing Game** on your local mach
    ```bash
    git clone https://github.com/your-username/definition-guessing-game.git
 
-## Navigate to the Directory: ### Change to the project directory:
+## Navigate to the Directory: Change to the project directory:
 `cd definition-guessing-game`
 
-## Install Dependencies: ### Install the required Python modules:
+## Install Dependencies: Install the required Python modules:
 `pip install requests`
 
-## Run the Game: ### Run the game script:
+## Run the Game: Run the game script:
 `python dictionary.py`
